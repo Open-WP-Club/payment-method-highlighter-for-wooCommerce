@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name: Payment Method Highlighter for WooCommerce
+ * Tested up to: 7.1.4
  * Description: Show colour-coded payment and shipping method badges when an administrator opens a WooCommerce order.
  * Version: 1.4.0
  * Requires at least: 6.5
@@ -12,7 +13,7 @@
  * Text Domain: payment-method-highlighter-for-woocommerce
  * Domain Path: /languages
  * WC requires at least: 8.3
- * WC tested up to: 10.9
+ * WC tested up to: 11.2.2
  *
  * @package PaymentMethodHighlighter
  */
