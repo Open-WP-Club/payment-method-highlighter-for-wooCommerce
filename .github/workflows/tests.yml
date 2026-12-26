@@ -7,6 +7,8 @@ on:
     branches: [main]
     tags: ['v*']
   workflow_dispatch:
+  # The release package workflow runs these checks before it builds.
+  workflow_call:
 
 permissions:
   contents: read
