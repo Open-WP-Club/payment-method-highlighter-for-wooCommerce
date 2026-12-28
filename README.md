@@ -20,8 +20,8 @@ A modern WooCommerce plugin that shows a colour-coded payment-method badge when 
 
 ## Requirements
 
-- WordPress 6.5+
-- PHP 7.4+
+- WordPress 6.8+
+- PHP 8.2+
 - WooCommerce 8.3+ (tested through 10.9)
 
 <!-- OPENWPCLUB_SPONSORS_START -->
