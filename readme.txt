@@ -4,7 +4,7 @@ Tags: woocommerce, orders, payment methods, order management, admin
 Requires at least: 6.8
 Tested up to: 7.1.4
 Requires PHP: 8.2
-Stable tag: 1.3.0
+Stable tag: 1.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -38,6 +38,12 @@ No. It only adds a presentation layer to an existing WooCommerce payment method.
 No. Gateway availability rules, such as country, currency and cart restrictions, remain controlled by WooCommerce and the gateway plugin.
 
 == Changelog ==
+
+= 1.5.0 =
+* New: a "Keep data when the plugin is deleted" setting. Tick it to keep the settings and data when the plugin is deleted; unticked, deleting it removes them as before.
+* Declares WooCommerce as a required plugin.
+* Requires PHP 8.2.
+* Plugin header completed: requirements, licence and links.
 
 = 1.3.0 =
 
