@@ -46,6 +46,7 @@ final class Settings_Page extends \WC_Settings_Page {
 			$input = wp_unslash( $_POST[ Settings::OPTION_KEY ] );
 			update_option( Settings::OPTION_KEY, $this->settings->sanitize( $input ) );
 		}
+		update_option( 'pmh_keep_data', isset( $_POST['pmh_keep_data'] ) ? 'yes' : 'no' );
 
 		do_action( 'woocommerce_update_options_' . $this->id );
 	}
