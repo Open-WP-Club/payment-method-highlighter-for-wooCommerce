@@ -6,6 +6,7 @@
  * Version: 1.4.0
  * Requires at least: 6.8
  * Requires PHP: 8.2
+ * Requires Plugins: woocommerce
  * Author: OpenWPClub.com
  * Author URI: https://openwpclub.com
  * License: GPL-2.0-or-later
