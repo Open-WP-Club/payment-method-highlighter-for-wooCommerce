@@ -354,6 +354,16 @@ final class Settings {
 					<label for="pmh-show-missing-method"><input id="pmh-show-missing-method" name="<?php echo esc_attr( self::OPTION_KEY ); ?>[show_missing_method]" type="checkbox" value="yes" <?php checked( $options['show_missing_method'], 'yes' ); ?> /> <?php esc_html_e( 'Show a neutral “No payment method” badge instead of hiding it.', 'payment-method-highlighter-for-woocommerce' ); ?></label>
 				</td>
 			</tr>
+			<tr>
+				<th scope="row"><?php esc_html_e( 'Uninstall', 'payment-method-highlighter-for-woocommerce' ); ?></th>
+				<td>
+					<label>
+						<input type="checkbox" name="pmh_keep_data" value="yes" <?php checked( 'yes', get_option( 'pmh_keep_data' ) ); ?> />
+						<?php esc_html_e( 'Keep data when the plugin is deleted', 'payment-method-highlighter-for-woocommerce' ); ?>
+					</label>
+					<p class="description"><?php esc_html_e( 'When unticked, deleting the plugin from the Plugins screen also removes its settings and data.', 'payment-method-highlighter-for-woocommerce' ); ?></p>
+				</td>
+			</tr>
 		</table>
 
 		<h2><?php esc_html_e( 'Payment method colours', 'payment-method-highlighter-for-woocommerce' ); ?></h2>
