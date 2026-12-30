@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<ruleset name="payment-method-highlighter-for-woocommerce">
+	<description>Coding standard for payment-method-highlighter-for-woocommerce: the shared Open WP Club rules.</description>
+
+	<file>payment-method-highlighter-for-woocommerce.php</file>
+	<file>uninstall.php</file>
+	<file>includes</file>
+
+	<rule ref="OpenWPClub"/>
+
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="payment-method-highlighter-for-woocommerce"/>
+			</property>
+		</properties>
+	</rule>
+
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="pmh"/>
+				<element value="payment_method_highlighter_for_woocommerce"/>
+			</property>
+		</properties>
+	</rule>
+</ruleset>

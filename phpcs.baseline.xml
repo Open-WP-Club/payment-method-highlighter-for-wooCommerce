@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpcs-baseline version="3.13.6">
+<violation file="includes/class-pmh-assets.php" sniff="WordPress.Files.FileName.InvalidClassFileName" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="includes/class-pmh-assets.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedNamespaceFound" signature="4f7f7bd7af0d341dd89dfb629d0bc330ada90c71"/>
+<violation file="includes/class-pmh-assets.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="includes/class-pmh-order-admin.php" sniff="WordPress.Files.FileName.InvalidClassFileName" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="includes/class-pmh-order-admin.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedNamespaceFound" signature="4f7f7bd7af0d341dd89dfb629d0bc330ada90c71"/>
+<violation file="includes/class-pmh-order-admin.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="includes/class-pmh-plugin.php" sniff="WordPress.Files.FileName.InvalidClassFileName" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="includes/class-pmh-plugin.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedNamespaceFound" signature="4f7f7bd7af0d341dd89dfb629d0bc330ada90c71"/>
+<violation file="includes/class-pmh-plugin.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="includes/class-pmh-settings-page.php" sniff="WordPress.Files.FileName.InvalidClassFileName" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="includes/class-pmh-settings-page.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound" signature="3532c8f58f21f3b99d0dd7bff623e37b2e7dcc7b"/>
+<violation file="includes/class-pmh-settings-page.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedNamespaceFound" signature="4f7f7bd7af0d341dd89dfb629d0bc330ada90c71"/>
+<violation file="includes/class-pmh-settings-page.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="includes/class-pmh-settings-page.php" sniff="WordPress.Security.NonceVerification.Missing" signature="5b9f8818671cf93c53102c27e8831fbb1a78b94f"/>
+<violation file="includes/class-pmh-settings-page.php" sniff="WordPress.Security.NonceVerification.Missing" signature="6678ff62400702001570bfeb93544ab4ebdf58e1"/>
+<violation file="includes/class-pmh-settings-page.php" sniff="WordPress.Security.NonceVerification.Missing" signature="9fc1dc9f7341ce00f258980df46de0baa065213e"/>
+<violation file="includes/class-pmh-settings-page.php" sniff="WordPress.Security.ValidatedSanitizedInput.InputNotSanitized" signature="6678ff62400702001570bfeb93544ab4ebdf58e1"/>
+<violation file="includes/class-pmh-settings.php" sniff="Squiz.PHP.DisallowSizeFunctionsInLoops.Found" signature="52bb3b5bc61d88895f70159bf45ebfc073c54917"/>
+<violation file="includes/class-pmh-settings.php" sniff="Squiz.PHP.EmbeddedPhp.ContentAfterEnd" signature="1ffd39fc31e93b43d4112afc5a08ba47f8e5104b"/>
+<violation file="includes/class-pmh-settings.php" sniff="Squiz.PHP.EmbeddedPhp.ContentAfterOpen" signature="dba9f7f77496f0fea2c589b85cc00cbae2fa5af5"/>
+<violation file="includes/class-pmh-settings.php" sniff="WordPress.Files.FileName.InvalidClassFileName" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="includes/class-pmh-settings.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedNamespaceFound" signature="4f7f7bd7af0d341dd89dfb629d0bc330ada90c71"/>
+<violation file="includes/class-pmh-settings.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="payment-method-highlighter-for-woocommerce.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound" signature="0eb4a74edf5e8dab4442bd4b1a15979f1762f51e"/>
+<violation file="payment-method-highlighter-for-woocommerce.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound" signature="5abfe655e535de4c97852a7bfb42dc6b0460cff8"/>
+<violation file="payment-method-highlighter-for-woocommerce.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound" signature="97671fd2792b08c677678e46a02eaa5f8b29e768"/>
+<violation file="payment-method-highlighter-for-woocommerce.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound" signature="d6d9457876577356bd4fe0123f7cf0e08d544ffe"/>
+<violation file="payment-method-highlighter-for-woocommerce.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="uninstall.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.ShortPrefixPassed" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+</phpcs-baseline>
+

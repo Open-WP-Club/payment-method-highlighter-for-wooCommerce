@@ -17,20 +17,20 @@ final class Settings {
 
 	public static function defaults() {
 		return array(
-			'schema_version'                  => 4,
-			'enabled'                         => 'yes',
-			'show_in_order_list'              => 'yes',
-			'show_in_order_details'           => 'yes',
-			'show_in_order_header'            => 'no',
-			'show_missing_method'             => 'no',
-			'methods'                         => array(),
-			'shipping_enabled'                => 'yes',
-			'show_shipping_in_order_list'     => 'yes',
-			'show_shipping_in_order_details'  => 'yes',
-			'show_shipping_in_order_header'   => 'no',
-			'show_missing_shipping_method'    => 'no',
-			'shipping_methods'                => array(),
-			'shipping_keywords'               => self::shipping_keyword_defaults(),
+			'schema_version'                 => 4,
+			'enabled'                        => 'yes',
+			'show_in_order_list'             => 'yes',
+			'show_in_order_details'          => 'yes',
+			'show_in_order_header'           => 'no',
+			'show_missing_method'            => 'no',
+			'methods'                        => array(),
+			'shipping_enabled'               => 'yes',
+			'show_shipping_in_order_list'    => 'yes',
+			'show_shipping_in_order_details' => 'yes',
+			'show_shipping_in_order_header'  => 'no',
+			'show_missing_shipping_method'   => 'no',
+			'shipping_methods'               => array(),
+			'shipping_keywords'              => self::shipping_keyword_defaults(),
 		);
 	}
 
@@ -149,8 +149,8 @@ final class Settings {
 		}
 
 		$is_previous_version = ! isset( $stored['schema_version'] );
-		$options            = wp_parse_args( $stored, self::defaults() );
-		$options['methods'] = isset( $options['methods'] ) && is_array( $options['methods'] ) ? $options['methods'] : array();
+		$options             = wp_parse_args( $stored, self::defaults() );
+		$options['methods']  = isset( $options['methods'] ) && is_array( $options['methods'] ) ? $options['methods'] : array();
 
 		// Version 1.0 saved every method as disabled by default. Promote those
 		// records once so existing stores receive the new colour-first behaviour.
@@ -173,7 +173,7 @@ final class Settings {
 		$options = self::defaults();
 		$gateway = isset( $legacy['gateway_id'] ) ? sanitize_key( $legacy['gateway_id'] ) : '';
 
-		$options['enabled']           = isset( $legacy['enabled'] ) ? $legacy['enabled'] : 'yes';
+		$options['enabled'] = isset( $legacy['enabled'] ) ? $legacy['enabled'] : 'yes';
 		if ( $gateway ) {
 			$options['methods'][ $gateway ] = array(
 				'enabled'      => 'yes',
@@ -239,10 +239,10 @@ final class Settings {
 	}
 
 	public function sanitize( $input ) {
-		$input      = is_array( $input ) ? $input : array();
-		$gateways   = $this->payment_gateways();
+		$input       = is_array( $input ) ? $input : array();
+		$gateways    = $this->payment_gateways();
 		$raw_methods = isset( $input['methods'] ) && is_array( $input['methods'] ) ? $input['methods'] : array();
-		$methods    = array();
+		$methods     = array();
 
 		foreach ( $gateways as $gateway_id => $gateway ) {
 			$raw    = isset( $raw_methods[ $gateway_id ] ) && is_array( $raw_methods[ $gateway_id ] ) ? $raw_methods[ $gateway_id ] : array();
@@ -255,9 +255,9 @@ final class Settings {
 			);
 		}
 
-		$shipping_list         = $this->shipping_methods();
-		$raw_shipping_methods  = isset( $input['shipping_methods'] ) && is_array( $input['shipping_methods'] ) ? $input['shipping_methods'] : array();
-		$shipping_methods      = array();
+		$shipping_list        = $this->shipping_methods();
+		$raw_shipping_methods = isset( $input['shipping_methods'] ) && is_array( $input['shipping_methods'] ) ? $input['shipping_methods'] : array();
+		$shipping_methods     = array();
 
 		foreach ( $shipping_list as $method_id => $shipping_method ) {
 			$raw    = isset( $raw_shipping_methods[ $method_id ] ) && is_array( $raw_shipping_methods[ $method_id ] ) ? $raw_shipping_methods[ $method_id ] : array();
@@ -270,7 +270,7 @@ final class Settings {
 			);
 		}
 
-		$raw_keyword_rows = isset( $input['shipping_keywords'] ) && is_array( $input['shipping_keywords'] ) ? $input['shipping_keywords'] : array();
+		$raw_keyword_rows  = isset( $input['shipping_keywords'] ) && is_array( $input['shipping_keywords'] ) ? $input['shipping_keywords'] : array();
 		$shipping_keywords = array();
 
 		foreach ( $raw_keyword_rows as $raw_row ) {
@@ -290,20 +290,20 @@ final class Settings {
 		}
 
 		return array(
-			'schema_version'                  => 4,
-			'enabled'                         => isset( $input['enabled'] ) ? 'yes' : 'no',
-			'show_in_order_list'              => isset( $input['show_in_order_list'] ) ? 'yes' : 'no',
-			'show_in_order_details'           => isset( $input['show_in_order_details'] ) ? 'yes' : 'no',
-			'show_in_order_header'            => isset( $input['show_in_order_header'] ) ? 'yes' : 'no',
-			'show_missing_method'             => isset( $input['show_missing_method'] ) ? 'yes' : 'no',
-			'methods'                         => $methods,
-			'shipping_enabled'                => isset( $input['shipping_enabled'] ) ? 'yes' : 'no',
-			'show_shipping_in_order_list'     => isset( $input['show_shipping_in_order_list'] ) ? 'yes' : 'no',
-			'show_shipping_in_order_details'  => isset( $input['show_shipping_in_order_details'] ) ? 'yes' : 'no',
-			'show_shipping_in_order_header'   => isset( $input['show_shipping_in_order_header'] ) ? 'yes' : 'no',
-			'show_missing_shipping_method'    => isset( $input['show_missing_shipping_method'] ) ? 'yes' : 'no',
-			'shipping_methods'                => $shipping_methods,
-			'shipping_keywords'               => $shipping_keywords,
+			'schema_version'                 => 4,
+			'enabled'                        => isset( $input['enabled'] ) ? 'yes' : 'no',
+			'show_in_order_list'             => isset( $input['show_in_order_list'] ) ? 'yes' : 'no',
+			'show_in_order_details'          => isset( $input['show_in_order_details'] ) ? 'yes' : 'no',
+			'show_in_order_header'           => isset( $input['show_in_order_header'] ) ? 'yes' : 'no',
+			'show_missing_method'            => isset( $input['show_missing_method'] ) ? 'yes' : 'no',
+			'methods'                        => $methods,
+			'shipping_enabled'               => isset( $input['shipping_enabled'] ) ? 'yes' : 'no',
+			'show_shipping_in_order_list'    => isset( $input['show_shipping_in_order_list'] ) ? 'yes' : 'no',
+			'show_shipping_in_order_details' => isset( $input['show_shipping_in_order_details'] ) ? 'yes' : 'no',
+			'show_shipping_in_order_header'  => isset( $input['show_shipping_in_order_header'] ) ? 'yes' : 'no',
+			'show_missing_shipping_method'   => isset( $input['show_missing_shipping_method'] ) ? 'yes' : 'no',
+			'shipping_methods'               => $shipping_methods,
+			'shipping_keywords'              => $shipping_keywords,
 		);
 	}
 
@@ -383,7 +383,8 @@ final class Settings {
 								<td>
 									<strong><?php echo esc_html( $gateway['title'] ); ?></strong><br />
 									<code><?php echo esc_html( $gateway_id ); ?></code>
-									<?php if ( ! $gateway['active'] ) : ?><p class="description"><?php esc_html_e( 'Inactive in WooCommerce', 'payment-method-highlighter-for-woocommerce' ); ?></p><?php endif; ?>
+									<?php if ( ! $gateway['active'] ) :
+										?><p class="description"><?php esc_html_e( 'Inactive in WooCommerce', 'payment-method-highlighter-for-woocommerce' ); ?></p><?php endif; ?>
 								</td>
 								<td><label class="screen-reader-text" for="pmh-method-<?php echo esc_attr( $gateway_id ); ?>-enabled"><?php esc_html_e( 'Use colour for this method', 'payment-method-highlighter-for-woocommerce' ); ?></label><input id="pmh-method-<?php echo esc_attr( $gateway_id ); ?>-enabled" name="<?php echo esc_attr( self::OPTION_KEY ); ?>[methods][<?php echo esc_attr( $gateway_id ); ?>][enabled]" type="checkbox" value="yes" <?php checked( $method['enabled'], 'yes' ); ?> /></td>
 								<td><label class="screen-reader-text" for="pmh-method-<?php echo esc_attr( $gateway_id ); ?>-colour"><?php esc_html_e( 'Accent colour', 'payment-method-highlighter-for-woocommerce' ); ?></label><input id="pmh-method-<?php echo esc_attr( $gateway_id ); ?>-colour" name="<?php echo esc_attr( self::OPTION_KEY ); ?>[methods][<?php echo esc_attr( $gateway_id ); ?>][accent_color]" type="color" value="<?php echo esc_attr( $method['accent_color'] ); ?>" /></td>
