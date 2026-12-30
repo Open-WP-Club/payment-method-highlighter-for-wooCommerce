@@ -28,7 +28,7 @@ final class Plugin {
 	}
 
 	private function __construct() {
-		$this->settings    = new Settings();
+		$this->settings = new Settings();
 		new Assets();
 		$this->order_admin = new Order_Admin( $this->settings );
 
@@ -75,5 +75,4 @@ final class Plugin {
 
 		return $pages;
 	}
-
 }

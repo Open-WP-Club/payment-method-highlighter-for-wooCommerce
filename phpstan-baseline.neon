@@ -1,0 +1,7 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Property PMH\\Plugin\:\:\$order_admin is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: includes/class-pmh-plugin.php

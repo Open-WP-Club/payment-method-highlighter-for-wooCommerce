@@ -34,7 +34,7 @@ require_once PMH_PATH . 'includes/class-pmh-order-admin.php';
 
 add_action(
 	'before_woocommerce_init',
-	static function() {
+	static function () {
 		if ( class_exists( '\\Automattic\\WooCommerce\\Utilities\\FeaturesUtil' ) ) {
 			\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'custom_order_tables', PMH_FILE, true );
 		}
@@ -43,14 +43,14 @@ add_action(
 
 add_action(
 	'plugins_loaded',
-	static function() {
+	static function () {
 		PMH\Plugin::instance();
 	}
 );
 
 register_activation_hook(
 	PMH_FILE,
-	static function() {
+	static function () {
 		if ( false === get_option( PMH\Settings::OPTION_KEY, false ) ) {
 			add_option( PMH\Settings::OPTION_KEY, PMH\Settings::defaults() );
 		}
