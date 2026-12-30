@@ -42,8 +42,12 @@ final class Settings_Page extends \WC_Settings_Page {
 	 * Save the structured option from the standard WooCommerce settings form.
 	 */
 	public function save() {
+		// WooCommerce checks this nonce before it calls save(); checking it here
+		// too keeps the save safe if anything else ever calls it.
+		check_admin_referer( 'woocommerce-settings' );
+
 		if ( isset( $_POST[ Settings::OPTION_KEY ] ) ) {
-			$input = wp_unslash( $_POST[ Settings::OPTION_KEY ] );
+			$input = wp_unslash( $_POST[ Settings::OPTION_KEY ] ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Settings::sanitize() checks every field on the next line.
 			update_option( Settings::OPTION_KEY, $this->settings->sanitize( $input ) );
 		}
 		update_option( 'pmh_keep_data', isset( $_POST['pmh_keep_data'] ) ? 'yes' : 'no' );
